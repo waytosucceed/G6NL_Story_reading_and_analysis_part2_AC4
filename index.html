@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Activity 4</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="wts.css">
+    <link rel="icon" type="image/x-icon" href="Logo_last.png">
+    <style>
+        #stanza1 {
+            width: 60%;
+            height: 400px;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header" style="width:100%; box-shadow:5px 5px 10px rgb(0, 0, 0); padding-bottom:10px;">
+        <img src="Logo.png" width="5%" style="float:left; margin-top:25px;" class="img-responsive">
+        <span><img src="header.png" width="30%" height="auto" class="img-responsive"></span>
+    </div>
+    <br>
+    <div class="container mt-5">
+        <p style="font-size: 1.5rem;font-weight: 600;">
+        Give 3-4 line answers for these questions.
+        </p>
+        <ol style="font-size: 1.5rem;">
+            <li>How do you know that Yan was a determined boy?</li>
+            <li>When and where did Yan see the first hoofmark of a deer?</li>
+        </ol>
+        <p style="font-size: 1.5rem;font-weight: 600;">
+          Reasoning-based question:
+
+        </p>
+        <ol style="font-size: 1.5rem;">
+            <li>How was Yan's experience a quest? Would you say it changed his life? How? </li>
+            <li>
+                Using the points below, explain how this story depicts the deer as almost magical beings.
+                <ul>
+                    <li>At first, Yan only heard about and saw signs of the deer. </li>
+                    <li>It took him many days and many miles to finally come across them. </li>
+                </ul>
+            </li>
+        </ol>
+       
+        
+                <hr>
+        
+        <div style="font-size: 1.3rem;">
+            <p><b>Q1.</b> Why did Yan forget his rifle when he saw the deer? (Short answer)</p>
+            <button class="btn btn-primary mb-2" onclick="toggleAnswer('b1')">Show Answer</button>
+            <p id="b1" style="display: none;">Yan was so amazed and spellbound by the beauty and grace of the deer that he completely forgot about hunting.</p>
+
+            <br><br><p><b>Q2.</b> What did Yan see when he looked up in the glade? (Short answer)</p>
+            <button class="btn btn-primary mb-2" onclick="toggleAnswer('b2')">Show Answer</button>
+            <p id="b2" style="display: none;">Yan saw two big-eared, greyish animals—the deer—standing on a bank and gazing at him.</p>
+
+            <br><br><p><b>Q3.</b> How did the deer’s movements impress Yan? (Long answer)</p>
+            <button class="btn btn-primary mb-2" onclick="toggleAnswer('b3')">Show Answer</button>
+            <p id="b3" style="display: none;">Yan was astonished by the effortless and graceful movements of the deer. They bounded up and down lightly, rising six to eight feet into the air with the tiniest touch of their hooves. When they ran away, their leaps covered eighteen to thirty feet, making them seem like “wingless birds” flying through the air. Their smooth, powerful jumps filled Yan with awe and admiration.</p>
+
+            <br><br><p><b>Q4.</b> Why did Yan say, “I’m glad they got away”? What does this show about his character? (Long answer)</p>
+            <button class="btn btn-primary mb-2" onclick="toggleAnswer('b4')">Show Answer</button>
+            <p id="b4" style="display: none;">Yan said this because he felt grateful for having witnessed something extraordinary rather than feeling disappointed about not catching the deer. This shows that Yan valued the beauty of nature and the wonder of the experience more than the success of the hunt. It reveals his sensitivity, respect for wildlife, and appreciation of the natural world’s magic.</p>
+        </div>
+
+        
+    </div>
+    
+    
+    <br>
+        <div class="container ">  
+        <div style="background-color: #EEEEEE; padding: 1rem; border-radius: 1rem;">
+            <h3 style="text-align: center;">Instructions</h3>
+            <ol style="font-size: 20px;">
+                <li>Click on the link <a href="https://docs.google.com/document/u/0/?ec=asw-docs-globalnav-goto" target="_blank"><b>here</b></a>👈.</li>
+                <li>When Google Docs opens, click on the Blank Doc option.</li>
+                <li>Click on the blank tab at the top left-hand side corner that says <b>'Untitled doc'</b> and name your document.</li>
+                <li>Answer the questions.</li>
+                <li>Once done, click on share in the top right corner of the screen.</li>
+                <li>Change the General Access mode from <b>'Restricted'</b> to <b>"Anyone with the link"</b>.</li>
+                <li>Then copy the link and share it with your teacher.</li>
+            </ol>
+        </div>
+    </div>
+    
+    <script>
+    function toggleAnswer(id) {
+        const answer = document.getElementById(id);
+        if (answer.style.display === "none") {
+            answer.style.display = "block";
+        } else {
+            answer.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
